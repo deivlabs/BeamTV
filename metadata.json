@@ -1,0 +1,6 @@
+{
+  "name": "BeamTV",
+  "description": "Lightweight TV Box Web Browser optimized for D-pad remote navigation, built-in ad blocking, virtual TV keyboard, and privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

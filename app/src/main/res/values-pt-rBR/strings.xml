@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BeamTV</string>
+    <string name="tagline">Navegador para TV Box</string>
+    <string name="incognito_badge">Anônimo</string>
+    <string name="search_hint">Pesquisar ou digitar endereço…</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_forward">Avançar</string>
+    <string name="cd_reload">Recarregar página</string>
+    <string name="cd_stop">Parar carregamento</string>
+    <string name="cd_home">Ir para Início</string>
+    <string name="cd_bookmark_toggle">Alternar favorito</string>
+    <string name="cd_bookmarks_history">Favoritos e histórico</string>
+    <string name="cd_tabs">Gerenciar abas</string>
+    <string name="cd_settings">Configurações</string>
+    <string name="cd_ad_block">Status do bloqueador de anúncios</string>
+    <string name="cd_nav_mode">Alternar modo ponteiro ou rolagem</string>
+    <string name="cd_hide_bar">Ocultar barra de navegação</string>
+    <string name="cd_show_bar">Mostrar barra de navegação</string>
+    <string name="cd_keyboard">Abrir teclado virtual</string>
+    <string name="empty_bookmarks_title">Nenhum favorito salvo ainda</string>
+    <string name="empty_bookmarks_subtitle">Pressione o botão de estrela em qualquer site para fixá-lo aqui.</string>
+    <string name="empty_history_title">Histórico de navegação limpo</string>
+    <string name="empty_history_subtitle">As páginas visitadas aparecem aqui, exceto no Modo Anônimo.</string>
+</resources>
